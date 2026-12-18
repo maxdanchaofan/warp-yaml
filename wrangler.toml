@@ -11,3 +11,5 @@ enabled = true
 [[kv_namespaces]]
 binding = "KV"
 id = "e583236002b34646a347eb6385197dcc"
+
+preview_id = "e583236002b34646a347eb6385197dcc"
