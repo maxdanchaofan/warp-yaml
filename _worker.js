@@ -3203,18 +3203,3 @@ export default {
     },
 };
 
-// 供本机自检脚本复用（不参与线上路由）
-export {
-    md5,
-    生成完整配置,
-    renderMihomoConfig,
-    safeEqual,
-    // Shadowrocket（小火箭）订阅：供自检 / 测试复用，与 /sub 的 UA 分流共用同一份实现
-    生成Shadowrocket订阅,
-    生成Shadowrocket链接,
-    // 节点生成与端点解析：供自检脚本直接验证 IP / 端口导入能力
-    GetAmneziaWG,
-    GetMASQUEH3,
-    GetMASQUEH2,
-    parseEndpoint,
-};
